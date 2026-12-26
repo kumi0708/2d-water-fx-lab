@@ -1,0 +1,20 @@
+{
+  "name": "2d-water-fx-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "3D を使わずに描いた水を、11 の効果に分解して遊ぶ実験室 / Water drawn without any 3D",
+  "license": "MIT",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test 'tools/*.test.mjs'",
+    "media": "node tools/diagrams.mjs && node tools/media.mjs",
+    "check": "node tools/interact.mjs",
+    "bench": "node tools/bench.mjs"
+  },
+  "devDependencies": {
+    "gifenc": "^1.0.3",
+    "playwright": "^1.66.1",
+    "pngjs": "^7.0.0"
+  }
+}
