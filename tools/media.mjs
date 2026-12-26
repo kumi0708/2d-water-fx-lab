@@ -52,7 +52,7 @@ const jobs = {
   async layers() {
     const p = await open('look=realistic', [960, 540]), keys = layers.map(x => x[0]);
     // 効果ごとの見どころ: 着水から何コマ目か、どこを、どれだけ寄って見るか
-    const spots = { bed: [0, 0, .08, 1], depth: [0, 0, .08, 1], reflection: [0, -.1, .20, 1.5], fresnel: [0, -.1, .17, 1.5], waves: [10, -.35, .1, 1.6], refraction: [16, -.35, -.12, 1.7], caustics: [22, -.35, -.10, 1.3], micro: [22, .1, .14, 1.9], glints: [22, .35, .13, 1.9], foam: [30, -.35, .06, 2.4], spray: [16, -.35, .11, 2] };
+    const spots = { bed: [0, 0, .08, 1], depth: [0, 0, .08, 1], reflection: [0, -.1, .20, 1.5], fresnel: [0, -.1, .17, 1.5], waves: [10, -.35, .1, 1.6], refraction: [16, -.43, -.19, 2.7], caustics: [22, -.35, -.10, 1.3], micro: [22, .1, .14, 1.9], glints: [22, .35, .13, 1.9], foam: [30, -.35, .06, 2.4], spray: [16, -.35, .11, 2] };
     const list = keys.map((key, i) => ({ key, i, spot: spots[key] })).sort((a, b) => a.spot[0] - b.spot[0]);
     const pics = await p.evaluate(async ([keys, list]) => {
       lab.advance(300); lab.splash(-0.35, 1); let now = 0; const out = [];
@@ -78,7 +78,7 @@ const jobs = {
   },
   async passes() {
     const p = await open('look=realistic', [960, 540]);
-    for (const [key, data] of await p.evaluate(() => { lab.advance(300); lab.splash(-0.4, 1); lab.advance(15); return ['backdrop', 'beams', 'beneath', 'splash', 'ids', 'waves', 'final'].map(k => { lab.peek = k; return [k, grab(640, 360)]; }); })) save(`images/pass-${key}.jpg`, data);
+    for (const [key, data] of await p.evaluate(() => { lab.advance(300); lab.splash(-0.4, 1); lab.advance(15); return ['backdrop', 'beams', 'beneath', 'splash', 'ids', 'final', 'waves'].map(k => { lab.peek = k; if (k === 'waves') lab.advance(75); return [k, grab(640, 360)]; }); })) save(`images/pass-${key}.jpg`, data);
   },
   async screens() {
     await Promise.all(['ja', 'en'].map(async lang => { const p = await l.open('lang=' + lang, { size: [1280, 720] }); await p.evaluate(() => { lab.advance(300); lab.splash(-0.4, 1); lab.advance(15); }); await p.waitForTimeout(200); await p.screenshot({ path: `images/screen.${lang}.jpg`, type: 'jpeg', quality: 86 }); console.log(`images/screen.${lang}.jpg`); }));

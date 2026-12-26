@@ -54,8 +54,8 @@
 
 | | | |
 | --- | --- | --- |
-| ![森の岸だけの絵](images/pass-backdrop.jpg) **岸と空** 反射もしぶきも、この 1 枚をずらして使う | ![白い筋の絵](images/pass-beams.jpg) **光の柱** 水面で曲がった光を足した明るさ | ![水底と魚の絵](images/pass-beneath.jpg) **水の中** 屈折でゆらす前の、底と水草と魚 |
-| ![青白い点の集まり](images/pass-splash.jpg) **しぶきの濃さ** ぼけた点の足し算 | ![部分ごとに色分けした絵](images/pass-ids.jpg) **レイヤー番号** 輪郭線を引く場所を決める | ![V 字の模様](images/pass-waves.jpg) **波の履歴** 横が場所、縦が時間 |
+| ![森の岸だけの絵](images/pass-backdrop.jpg)<br>**岸と空**<br>反射もしぶきも、この 1 枚をずらして使う | ![白い筋の絵](images/pass-beams.jpg)<br>**光の柱**<br>水面で曲がった光を足した明るさ | ![水底と魚の絵](images/pass-beneath.jpg)<br>**水の中**<br>屈折でゆらす前の、底と水草と魚 |
+| ![青白い点の集まり](images/pass-splash.jpg)<br>**しぶきの濃さ**<br>ぼけた点の足し算 | ![部分ごとに色分けした絵](images/pass-ids.jpg)<br>**レイヤー番号**<br>輪郭線を引く場所を決める | ![V 字の模様](images/pass-waves.jpg)<br>**波の履歴**<br>横が場所、縦が時間 |
 
 これを波の形に沿って重ね、にじみと色を整えると完成です。
 
@@ -198,9 +198,9 @@
 
 | | | |
 | --- | --- | --- |
-| [![](images/look-realistic.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=realistic) **本物** 11 の効果をすべて重ねる | [![](images/look-cel.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=cel) **セル画** 反射を消し、光の網を水面へ上げて、くっきり切り抜く | [![](images/look-ukiyoe.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=ukiyoe) **浮世絵** 波の高さが同じ所に線を引く。輪郭は墨、仕上げに紙の目 |
-| [![](images/look-pixel.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=pixel) **ドット絵** 最初から小さな絵として描き、32 色と市松模様で塗る | [![](images/look-biolum.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=biolum) **夜光虫** 波の傾きが急な所だけ、光の粒を灯す | [![](images/look-synthwave.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=synthwave) **シンセウェーブ** 光の網の乱れを 0 にする。すると、まっすぐな格子になる |
-| [![](images/look-lava.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=lava) **溶岩** 岩の皮を浮かべ、光の網を割れ目に見せる | [![](images/look-ice.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=ice) **氷** 波と時間を止める。光の網が割れ目になる | [![](images/look-swamp.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=swamp) **沼** 光を強く吸う水に、浮き草。水がはねると草がどく |
+| [![](images/look-realistic.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=realistic)<br>**本物**<br>11 の効果をすべて重ねる | [![](images/look-cel.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=cel)<br>**セル画**<br>反射を消し、光の網を水面へ上げて、くっきり切り抜く | [![](images/look-ukiyoe.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=ukiyoe)<br>**浮世絵**<br>波の高さが同じ所に線を引く。輪郭は墨、仕上げに紙の目 |
+| [![](images/look-pixel.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=pixel)<br>**ドット絵**<br>最初から小さな絵として描き、32 色と市松模様で塗る | [![](images/look-biolum.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=biolum)<br>**夜光虫**<br>波の傾きが急な所だけ、光の粒を灯す | [![](images/look-synthwave.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=synthwave)<br>**シンセウェーブ**<br>光の網の乱れを 0 にする。すると、まっすぐな格子になる |
+| [![](images/look-lava.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=lava)<br>**溶岩**<br>岩の皮を浮かべ、光の網を割れ目に見せる | [![](images/look-ice.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=ice)<br>**氷**<br>波と時間を止める。光の網が割れ目になる | [![](images/look-swamp.jpg)](https://kumi0708.github.io/2d-water-fx-lab/?look=swamp)<br>**沼**<br>光を強く吸う水に、浮き草。水がはねると草がどく |
 
 輪郭線の引き方にも工夫があります。3D なら奥行きの差を使う所ですが、このデモには奥行きがありません。代わりに「岸は何番、水面は何番」という**レイヤー番号**を絵に書き込み、番号が変わる所に線を引きます。
 
