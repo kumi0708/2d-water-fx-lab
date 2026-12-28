@@ -8,7 +8,7 @@
 
 ### ▶ [Play in your browser](https://kumi0708.github.io/2d-water-fx-lab/?lang=en)
 
-Nothing to install. It works on phones too.
+Nothing to install. It works on phones too. There is also an [illustrated article in Japanese](article/README.md).
 
 | Do this | See this |
 | --- | --- |
@@ -251,6 +251,7 @@ Run the tests with `npm test`. The browser checks and the README images need `np
 | `npm run check` | Taps and drags in a real browser |
 | `npm run bench` | Measures drawing time per frame |
 | `npm run media` | Rebuilds the photos and animations in this README |
+| `npm run article` | Rebuilds the cover and figures of the article |
 
 | File | Role |
 | --- | --- |

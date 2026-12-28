@@ -10,7 +10,8 @@
     "test": "node --test 'tools/*.test.mjs'",
     "media": "node tools/diagrams.mjs && node tools/media.mjs",
     "check": "node tools/interact.mjs",
-    "bench": "node tools/bench.mjs"
+    "bench": "node tools/bench.mjs",
+    "article": "node tools/article.mjs"
   },
   "devDependencies": {
     "gifenc": "^1.0.3",

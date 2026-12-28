@@ -8,7 +8,7 @@
 
 ### ▶ [ブラウザで遊ぶ](https://kumi0708.github.io/2d-water-fx-lab/)
 
-インストールは不要です。スマホでも動きます。
+インストールは不要です。スマホでも動きます。技術を順に読みたい方は、[絵で見る解説記事](article/README.md)へどうぞ。
 
 | 操作 | 起きること |
 | --- | --- |
@@ -251,6 +251,7 @@ cd 2d-water-fx-lab && npm start
 | `npm run check` | 本物のブラウザで、タップやドラッグを試す |
 | `npm run bench` | 1 コマの描画時間を測る |
 | `npm run media` | この README の写真と動画を作り直す |
+| `npm run article` | 解説記事の表紙と図を作り直す |
 
 | ファイル | 役割 |
 | --- | --- |
